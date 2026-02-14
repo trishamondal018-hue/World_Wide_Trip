@@ -1,0 +1,15 @@
+127.0.0.1 - - [02/Apr/2025:00:24:34 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:24:35 +0530] "GET /OnlineTourAndTravel/Home.jsp HTTP/1.1" 200 3589
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:24:35 +0530] "GET /OnlineTourAndTravel/home/Login.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:24:35 +0530] "GET /OnlineTourAndTravel/home/Home.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:24:35 +0530] "GET /OnlineTourAndTravel/images/b.jpg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:24:35 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:37:01 +0530] "GET /OnlineTourAndTravel/Home.jsp HTTP/1.1" 200 3589
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:37:14 +0530] "GET /OnlineTourAndTravel/home/HomePackages.jsp HTTP/1.1" 200 8400
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:37:14 +0530] "GET /OnlineTourAndTravel/home/home/Login.css HTTP/1.1" 404 803
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:37:14 +0530] "GET /OnlineTourAndTravel/home/home/Home.css HTTP/1.1" 404 802
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:37:14 +0530] "GET /OnlineTourAndTravel/packages/Kashmir.jpg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:37:14 +0530] "GET /OnlineTourAndTravel/packages/Rajasthan.jpg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:37:14 +0530] "GET /OnlineTourAndTravel/packages/Andaman.jpg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:37:14 +0530] "GET /OnlineTourAndTravel/packages/Goa.jpg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Apr/2025:00:37:14 +0530] "POST /OnlineTourAndTravel/SelectHomePackage HTTP/1.1" 200 2026

@@ -1,0 +1,14 @@
+127.0.0.1 - - [14/Feb/2025:21:45:59 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:21:46:01 +0530] "GET /OnlineTourAndTravel/Home.jsp HTTP/1.1" 200 3589
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:21:46:01 +0530] "GET /OnlineTourAndTravel/home/Home.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:21:46:01 +0530] "GET /OnlineTourAndTravel/home/Login.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:21:46:01 +0530] "GET /OnlineTourAndTravel/images/b.jpg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:21:46:01 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:22:20:37 +0530] "GET /OnlineTourAndTravel/home/Login.jsp HTTP/1.1" 200 5493
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:22:20:48 +0530] "POST /OnlineTourAndTravel/Login HTTP/1.1" 200 7
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:22:20:48 +0530] "GET /OnlineTourAndTravel/User/User.jsp HTTP/1.1" 200 4629
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:22:20:48 +0530] "GET /OnlineTourAndTravel/User/Home.css HTTP/1.1" 404 793
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:22:20:48 +0530] "GET /OnlineTourAndTravel/home/Aside.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:22:20:48 +0530] "GET /OnlineTourAndTravel/User/home/Aside.css HTTP/1.1" 404 803
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:22:20:48 +0530] "GET /OnlineTourAndTravel/User/home/Home.css HTTP/1.1" 404 802
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:22:20:49 +0530] "GET /OnlineTourAndTravel/User/Home.css HTTP/1.1" 404 793
